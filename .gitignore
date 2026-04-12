@@ -1,0 +1,6 @@
+.env
+.env.local
+*.pem
+*.key
+logs/
+.DS_Store
